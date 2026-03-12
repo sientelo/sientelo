@@ -1,5 +1,5 @@
 - 👋 I’m Paul
-- 👀 I’m interested in Linux
+- 👀 I’m interested in structuring data
 - 📫 Reach me at https://paulmurray.pm
 
 <!---
