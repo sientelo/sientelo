@@ -1,5 +1,5 @@
 - 👋 I’m Paul
-- 👀 I’m interested in structuring data
+- 👀 I’m interested in structured data
 - 📫 Reach me at https://paulmurray.pm
 
 <!---
