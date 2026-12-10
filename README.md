@@ -1,6 +1,4 @@
 - 👋 I’m Paul
-- 👀 I’m interested in structured data
-- 📫 Reach me at https://paulmurray.pm
 
 <!---
 sientelo/sientelo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
